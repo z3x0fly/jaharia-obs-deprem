@@ -96,10 +96,7 @@ Veya phpMyAdmin üzerinden:
 
 ### Adım 4: API Token Alın
 
-1. [Deprem API Admin Paneli](https://deprem.jaharia.dev/admin) adresine gidin
-2. Yeni bir kullanıcı oluşturun
-3. Kullanıcıya "API Anahtarı Oluştur" butonuna tıklayın
-4. Token'ı kopyalayın
+API Token için geliştirici ile iletişime geçmeniz ŞART! discrod : w0fly
 
 ### Adım 5: Ayarları Yapın
 
