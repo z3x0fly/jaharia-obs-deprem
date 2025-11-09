@@ -1,0 +1,37 @@
+# PHP
+*.log
+*.cache
+.htaccess.local
+php_errors.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Config (güvenlik)
+config.local.php
+
+# Session files
+sessions/
+
+# Composer
+vendor/
+composer.lock
+
+# Node modules (eğer kullanılıyorsa)
+node_modules/
+package-lock.json
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
